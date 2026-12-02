@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-01T16:46:06+00:00",
-  "last_checked_at": "2026-12-01T16:46:06+00:00",
+  "generated_at": "2026-12-02T22:10:57+00:00",
+  "last_checked_at": "2026-12-02T22:10:57+00:00",
   "timezone": "Asia/Shanghai",
   "sources_note": "自动发现未进行同行评审；期刊与会议分区须人工核实。",
   "fetch_status": [
@@ -13,12 +13,12 @@
     {
       "source": "arXiv",
       "ok": true,
-      "collected": 4
+      "collected": 5
     },
     {
       "source": "Crossref",
-      "ok": true,
-      "collected": 0
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "Semantic Scholar",
@@ -33,7 +33,7 @@
     {
       "source": "IEEE Spectrum",
       "ok": true,
-      "collected": 3
+      "collected": 2
     },
     {
       "source": "Communications of the ACM · News",
@@ -109,6 +109,48 @@
       "impact_factor_year": null,
       "impact_factor_source": "",
       "letpub_url": ""
+    },
+    {
+      "id": "arxiv-fadb828f56d1c9",
+      "type": "paper",
+      "publication_type": "preprint",
+      "discovered_via": [
+        "arXiv"
+      ],
+      "category": "时空预测",
+      "topics": [
+        "交通预测"
+      ],
+      "title": "TC-GNN-Flow: Relational Coupling Flows with Calibrated Intervals for Traffic Forecasting",
+      "title_zh": "",
+      "date": "2026-12-01",
+      "source": "arXiv",
+      "venue": "arXiv 预印本",
+      "status": "预印本 · 非录用证明",
+      "level": "等级尚未核验；不能依据元数据推定分区 / CCF 等级",
+      "verified": false,
+      "problem": "自动发现候选：尚未核对全文的研究问题与创新贡献，请点击原文阅读。",
+      "method": "原始英文摘要摘录（未经人工核验）：Traffic forecasting over sensor networks requires models that represent temporal evolution and multivariate dependence while keeping inference cost manageable. Neural ODE-based forecasters provide a continuous-time formulation, but their reliance on iterative numerical solvers can make inference expensive in high-dimensional sensor networks. Many graph forecasters also depend on predefined road-network topology, which may not capture time-varying, data-driven dependencies. We propose TC-GNN-Flow, a relational-flow framework for traffic forecasting over sensor networks. The model combines a temporal-convolution encoder that aggregates learned representation channels through data-derived graphs with a solver-free Coupling Flow temporal module. For interval estimation, the model uses Flow-CQR",
+      "contribution": "自动采集不进行创新性、领先性或方法有效性的判断。",
+      "relevance": "待人工审核与多视角、自监督、动态图或事件引导交通预测研究的直接关联。",
+      "questions": [
+        "论文是否公开实验数据与源码？",
+        "是否使用与既有工作一致的评价协议？"
+      ],
+      "url": "http://arxiv.org/abs/2612.02281v1",
+      "doi": "",
+      "code": "",
+      "featured": false,
+      "editorial": false,
+      "venue_abbr": "arXiv",
+      "venue_full": "arXiv 预印本平台",
+      "ccf_grade": "不适用",
+      "ccf_listed": null,
+      "ccf_edition": null,
+      "ccf_source": "",
+      "cas_zone": "不适用",
+      "cas_edition": null,
+      "cas_source": ""
     },
     {
       "id": "ieee-spectrum-aa8069dc547fbc",
@@ -1013,9 +1055,9 @@
     }
   ],
   "daily_digest": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "ids": [
-      "openalex-07be4d1d7ac6e7"
+      "arxiv-fadb828f56d1c9"
     ],
     "target": "每天优选3–5篇；不足则不凑数",
     "mode": "算法初筛，未完成全文人工核验"
