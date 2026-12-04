@@ -1,24 +1,24 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-02T22:10:57+00:00",
-  "last_checked_at": "2026-12-02T22:10:57+00:00",
+  "generated_at": "2026-12-04T01:33:34+00:00",
+  "last_checked_at": "2026-12-04T01:33:34+00:00",
   "timezone": "Asia/Shanghai",
   "sources_note": "自动发现未进行同行评审；期刊与会议分区须人工核实。",
   "fetch_status": [
     {
       "source": "OpenAlex",
       "ok": true,
-      "collected": 2
+      "collected": 1
     },
     {
       "source": "arXiv",
       "ok": true,
-      "collected": 5
+      "collected": 4
     },
     {
       "source": "Crossref",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "collected": 0
     },
     {
       "source": "Semantic Scholar",
@@ -62,6 +62,48 @@
     }
   ],
   "items": [
+    {
+      "id": "arxiv-bd075ce9a7cec7",
+      "type": "paper",
+      "publication_type": "preprint",
+      "discovered_via": [
+        "arXiv"
+      ],
+      "category": "时空预测",
+      "topics": [
+        "交通预测"
+      ],
+      "title": "TraffiCL: Regime-Aware Continual Learning for Traffic Forecasting",
+      "title_zh": "",
+      "date": "2026-12-02",
+      "source": "arXiv",
+      "venue": "arXiv 预印本",
+      "status": "预印本 · 非录用证明",
+      "level": "等级尚未核验；不能依据元数据推定分区 / CCF 等级",
+      "verified": false,
+      "problem": "自动发现候选：尚未核对全文的研究问题与创新贡献，请点击原文阅读。",
+      "method": "原始英文摘要摘录（未经人工核验）：Large-scale transportation systems continuously generate streams of spatiotemporal data whose distributions evolve over time. Learning from such evolving data requires forecasting models to adapt to emerging traffic patterns while preserving and reusing historical knowledge. This is particularly challenging because traffic dynamics exhibit both non-stationarity and recurrence, where similar global traffic regimes may reappear after long intervals while exhibiting different local operating states. Existing continual learning approaches primarily focus on mitigating catastrophic forgetting, while task-specific parameter expansion can increase model complexity and limit knowledge reuse across recurring distributions. To address these challenges, we propose TraffiCL, a regime-aware continual l",
+      "contribution": "自动采集不进行创新性、领先性或方法有效性的判断。",
+      "relevance": "待人工审核与多视角、自监督、动态图或事件引导交通预测研究的直接关联。",
+      "questions": [
+        "论文是否公开实验数据与源码？",
+        "是否使用与既有工作一致的评价协议？"
+      ],
+      "url": "http://arxiv.org/abs/2612.03686v1",
+      "doi": "",
+      "code": "",
+      "featured": false,
+      "editorial": false,
+      "venue_abbr": "arXiv",
+      "venue_full": "arXiv 预印本平台",
+      "ccf_grade": "不适用",
+      "ccf_listed": null,
+      "ccf_edition": null,
+      "ccf_source": "",
+      "cas_zone": "不适用",
+      "cas_edition": null,
+      "cas_source": ""
+    },
     {
       "id": "openalex-07be4d1d7ac6e7",
       "type": "paper",
@@ -1055,9 +1097,9 @@
     }
   ],
   "daily_digest": {
-    "date": "2026-12-02",
+    "date": "2026-12-04",
     "ids": [
-      "arxiv-fadb828f56d1c9"
+      "arxiv-bd075ce9a7cec7"
     ],
     "target": "每天优选3–5篇；不足则不凑数",
     "mode": "算法初筛，未完成全文人工核验"
