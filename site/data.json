@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T01:33:34+00:00",
-  "last_checked_at": "2026-12-04T01:33:34+00:00",
+  "generated_at": "2026-12-05T08:34:02+00:00",
+  "last_checked_at": "2026-12-05T08:34:02+00:00",
   "timezone": "Asia/Shanghai",
   "sources_note": "自动发现未进行同行评审；期刊与会议分区须人工核实。",
   "fetch_status": [
     {
       "source": "OpenAlex",
       "ok": true,
-      "collected": 1
+      "collected": 4
     },
     {
       "source": "arXiv",
@@ -63,6 +63,56 @@
   ],
   "items": [
     {
+      "id": "openalex-bbcd1edcbc51e5",
+      "type": "paper",
+      "publication_type": "journal",
+      "discovered_via": [
+        "OpenAlex"
+      ],
+      "category": "事件与异常扰动",
+      "topics": [
+        "交通预测",
+        "事件",
+        "动态图"
+      ],
+      "title": "Adaptive Graph Pruning with Sudden Event Evaluation for Traffic Prediction Using Online Semi-Decentralized ST-GNNs",
+      "title_zh": "",
+      "date": "2026-12-03",
+      "source": "OpenAlex",
+      "venue": "Sensors",
+      "status": "数据库记录：article · 尚待核验",
+      "level": "等级尚未核验；不能依据元数据推定分区 / CCF 等级",
+      "verified": false,
+      "problem": "自动发现候选：尚未核对全文的研究问题与创新贡献，请点击原文阅读。",
+      "method": "原始英文摘要摘录（未经人工核验）：Spatio-temporal graph neural networks (ST-GNNs) model traffic data from geographically distributed sensors, but repeated node-feature exchanges between cloudlets create communication overhead. We propose adaptive cross-cloudlet pruning guided by validation feedback, with node protection based on previously observed speed changes. We also introduce sudden event prediction accuracy (SEPA), an event-conditioned metric evaluating speed predictions at observed, threshold-defined speed-change instances. We evaluate the approach in a simulated online semi-decentralized framework using traditional federated learning (FL), server-free FL, and gossip learning on PeMS-BAY and PeMSD7-M at 15-, 30-, and 60-min horizons. In the original single-run evaluation, adaptive pruning reduces simulated cross-clo",
+      "contribution": "自动采集不进行创新性、领先性或方法有效性的判断。",
+      "relevance": "待人工审核与多视角、自监督、动态图或事件引导交通预测研究的直接关联。",
+      "questions": [
+        "论文是否公开实验数据与源码？",
+        "是否使用与既有工作一致的评价协议？"
+      ],
+      "url": "https://doi.org/10.3390/s26237646",
+      "doi": "10.3390/s26237646",
+      "code": "",
+      "featured": false,
+      "editorial": false,
+      "venue_abbr": "Sensors",
+      "venue_full": "Sensors",
+      "ccf_grade": "待核验",
+      "ccf_listed": null,
+      "ccf_edition": "2026-03-31 第七版",
+      "ccf_source": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+      "cas_zone": "2025版待核验",
+      "cas_edition": "2025历史版",
+      "cas_source": "https://las.cas.cn/news/tzgg/202603/t20260327_8178738.html",
+      "cas_top": null,
+      "cas_verification": "",
+      "impact_factor": null,
+      "impact_factor_year": null,
+      "impact_factor_source": "",
+      "letpub_url": ""
+    },
+    {
       "id": "arxiv-bd075ce9a7cec7",
       "type": "paper",
       "publication_type": "preprint",
@@ -90,6 +140,48 @@
         "是否使用与既有工作一致的评价协议？"
       ],
       "url": "http://arxiv.org/abs/2612.03686v1",
+      "doi": "",
+      "code": "",
+      "featured": false,
+      "editorial": false,
+      "venue_abbr": "arXiv",
+      "venue_full": "arXiv 预印本平台",
+      "ccf_grade": "不适用",
+      "ccf_listed": null,
+      "ccf_edition": null,
+      "ccf_source": "",
+      "cas_zone": "不适用",
+      "cas_edition": null,
+      "cas_source": ""
+    },
+    {
+      "id": "arxiv-fadb828f56d1c9",
+      "type": "paper",
+      "publication_type": "preprint",
+      "discovered_via": [
+        "arXiv"
+      ],
+      "category": "时空预测",
+      "topics": [
+        "交通预测"
+      ],
+      "title": "TC-GNN-Flow: Relational Coupling Flows with Calibrated Intervals for Traffic Forecasting",
+      "title_zh": "",
+      "date": "2026-12-01",
+      "source": "arXiv",
+      "venue": "arXiv 预印本",
+      "status": "预印本 · 非录用证明",
+      "level": "等级尚未核验；不能依据元数据推定分区 / CCF 等级",
+      "verified": false,
+      "problem": "自动发现候选：尚未核对全文的研究问题与创新贡献，请点击原文阅读。",
+      "method": "原始英文摘要摘录（未经人工核验）：Traffic forecasting over sensor networks requires models that represent temporal evolution and multivariate dependence while keeping inference cost manageable. Neural ODE-based forecasters provide a continuous-time formulation, but their reliance on iterative numerical solvers can make inference expensive in high-dimensional sensor networks. Many graph forecasters also depend on predefined road-network topology, which may not capture time-varying, data-driven dependencies. We propose TC-GNN-Flow, a relational-flow framework for traffic forecasting over sensor networks. The model combines a temporal-convolution encoder that aggregates learned representation channels through data-derived graphs with a solver-free Coupling Flow temporal module. For interval estimation, the model uses Flow-CQR",
+      "contribution": "自动采集不进行创新性、领先性或方法有效性的判断。",
+      "relevance": "待人工审核与多视角、自监督、动态图或事件引导交通预测研究的直接关联。",
+      "questions": [
+        "论文是否公开实验数据与源码？",
+        "是否使用与既有工作一致的评价协议？"
+      ],
+      "url": "http://arxiv.org/abs/2612.02281v1",
       "doi": "",
       "code": "",
       "featured": false,
@@ -151,48 +243,6 @@
       "impact_factor_year": null,
       "impact_factor_source": "",
       "letpub_url": ""
-    },
-    {
-      "id": "arxiv-fadb828f56d1c9",
-      "type": "paper",
-      "publication_type": "preprint",
-      "discovered_via": [
-        "arXiv"
-      ],
-      "category": "时空预测",
-      "topics": [
-        "交通预测"
-      ],
-      "title": "TC-GNN-Flow: Relational Coupling Flows with Calibrated Intervals for Traffic Forecasting",
-      "title_zh": "",
-      "date": "2026-12-01",
-      "source": "arXiv",
-      "venue": "arXiv 预印本",
-      "status": "预印本 · 非录用证明",
-      "level": "等级尚未核验；不能依据元数据推定分区 / CCF 等级",
-      "verified": false,
-      "problem": "自动发现候选：尚未核对全文的研究问题与创新贡献，请点击原文阅读。",
-      "method": "原始英文摘要摘录（未经人工核验）：Traffic forecasting over sensor networks requires models that represent temporal evolution and multivariate dependence while keeping inference cost manageable. Neural ODE-based forecasters provide a continuous-time formulation, but their reliance on iterative numerical solvers can make inference expensive in high-dimensional sensor networks. Many graph forecasters also depend on predefined road-network topology, which may not capture time-varying, data-driven dependencies. We propose TC-GNN-Flow, a relational-flow framework for traffic forecasting over sensor networks. The model combines a temporal-convolution encoder that aggregates learned representation channels through data-derived graphs with a solver-free Coupling Flow temporal module. For interval estimation, the model uses Flow-CQR",
-      "contribution": "自动采集不进行创新性、领先性或方法有效性的判断。",
-      "relevance": "待人工审核与多视角、自监督、动态图或事件引导交通预测研究的直接关联。",
-      "questions": [
-        "论文是否公开实验数据与源码？",
-        "是否使用与既有工作一致的评价协议？"
-      ],
-      "url": "http://arxiv.org/abs/2612.02281v1",
-      "doi": "",
-      "code": "",
-      "featured": false,
-      "editorial": false,
-      "venue_abbr": "arXiv",
-      "venue_full": "arXiv 预印本平台",
-      "ccf_grade": "不适用",
-      "ccf_listed": null,
-      "ccf_edition": null,
-      "ccf_source": "",
-      "cas_zone": "不适用",
-      "cas_edition": null,
-      "cas_source": ""
     },
     {
       "id": "ieee-spectrum-aa8069dc547fbc",
@@ -1097,9 +1147,9 @@
     }
   ],
   "daily_digest": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "ids": [
-      "arxiv-bd075ce9a7cec7"
+      "openalex-bbcd1edcbc51e5"
     ],
     "target": "每天优选3–5篇；不足则不凑数",
     "mode": "算法初筛，未完成全文人工核验"
