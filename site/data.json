@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T08:19:40+00:00",
-  "last_checked_at": "2026-12-06T08:19:40+00:00",
+  "generated_at": "2026-12-07T09:08:37+00:00",
+  "last_checked_at": "2026-12-07T09:08:37+00:00",
   "timezone": "Asia/Shanghai",
   "sources_note": "自动发现未进行同行评审；期刊与会议分区须人工核实。",
   "fetch_status": [
@@ -18,7 +18,7 @@
     {
       "source": "Crossref",
       "ok": true,
-      "collected": 0
+      "collected": 2
     },
     {
       "source": "Semantic Scholar",
@@ -62,6 +62,55 @@
     }
   ],
   "items": [
+    {
+      "id": "crossref-35ab10384d05c3",
+      "type": "paper",
+      "publication_type": "journal",
+      "discovered_via": [
+        "Crossref"
+      ],
+      "category": "动态图与依赖",
+      "topics": [
+        "交通预测",
+        "动态图"
+      ],
+      "title": "An Interpretable Deep Learning Framework for Citywide Traffic Prediction under Missing Data and Heterogeneous Contextual Factors",
+      "title_zh": "",
+      "date": "2026-12-07",
+      "source": "Crossref",
+      "venue": "International Journal of Intelligent Transportation Systems Research",
+      "status": "DOI元数据 · 待人工核验",
+      "level": "等级尚未核验；不能依据元数据推定分区 / CCF 等级",
+      "verified": false,
+      "problem": "自动发现候选：尚未核对全文的研究问题与创新贡献，请点击原文阅读。",
+      "method": "原始英文摘要摘录（未经人工核验）：Abstract Citywide traffic forecasting is essential for traffic management, congestion monitoring, and urban policy. Although Graph Neural Networks (GNNs) are widely used for traffic prediction, their performance often depends on complete sensor coverage and reliable graph structures. In practice, irregular sensor deployment and substantial missing node observations can limit the spatial information available to GNNs, while incomplete or uncertain graph structure poses an additional challenge to their effectiveness. This study proposes the Deep Recurrent Embedding Traffic Prediction Network (DRETPN), a hybrid deep learning framework designed for citywide traffic prediction under missing and incomplete data conditions. DRETPN integrates temporal and spatial dependencies by combining Bidirect",
+      "contribution": "自动采集不进行创新性、领先性或方法有效性的判断。",
+      "relevance": "待人工审核与多视角、自监督、动态图或事件引导交通预测研究的直接关联。",
+      "questions": [
+        "论文是否公开实验数据与源码？",
+        "是否使用与既有工作一致的评价协议？"
+      ],
+      "url": "https://doi.org/10.1007/s13177-026-00727-5",
+      "doi": "10.1007/s13177-026-00727-5",
+      "code": "",
+      "featured": false,
+      "editorial": false,
+      "venue_abbr": "待核验",
+      "venue_full": "International Journal of Intelligent Transportation Systems Research",
+      "ccf_grade": "待核验",
+      "ccf_listed": null,
+      "ccf_edition": "2026-03-31 第七版",
+      "ccf_source": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+      "cas_zone": "2025版待核验",
+      "cas_edition": "2025历史版",
+      "cas_source": "https://las.cas.cn/news/tzgg/202603/t20260327_8178738.html",
+      "cas_top": null,
+      "cas_verification": "",
+      "impact_factor": null,
+      "impact_factor_year": null,
+      "impact_factor_source": "",
+      "letpub_url": ""
+    },
     {
       "id": "openalex-bbcd1edcbc51e5",
       "type": "paper",
@@ -1147,8 +1196,10 @@
     }
   ],
   "daily_digest": {
-    "date": "2026-12-06",
-    "ids": [],
+    "date": "2026-12-07",
+    "ids": [
+      "crossref-35ab10384d05c3"
+    ],
     "target": "每天优选3–5篇；不足则不凑数",
     "mode": "算法初筛，未完成全文人工核验"
   },
