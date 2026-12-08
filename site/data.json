@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T09:08:37+00:00",
-  "last_checked_at": "2026-12-07T09:08:37+00:00",
+  "generated_at": "2026-12-08T11:24:43+00:00",
+  "last_checked_at": "2026-12-08T11:24:43+00:00",
   "timezone": "Asia/Shanghai",
   "sources_note": "自动发现未进行同行评审；期刊与会议分区须人工核实。",
   "fetch_status": [
@@ -13,12 +13,12 @@
     {
       "source": "arXiv",
       "ok": true,
-      "collected": 4
+      "collected": 3
     },
     {
       "source": "Crossref",
       "ok": true,
-      "collected": 2
+      "collected": 0
     },
     {
       "source": "Semantic Scholar",
@@ -33,7 +33,7 @@
     {
       "source": "IEEE Spectrum",
       "ok": true,
-      "collected": 2
+      "collected": 1
     },
     {
       "source": "Communications of the ACM · News",
@@ -204,7 +204,7 @@
       "cas_source": ""
     },
     {
-      "id": "arxiv-fadb828f56d1c9",
+      "id": "arxiv-1b7035002ec2d1",
       "type": "paper",
       "publication_type": "preprint",
       "discovered_via": [
@@ -230,7 +230,7 @@
         "论文是否公开实验数据与源码？",
         "是否使用与既有工作一致的评价协议？"
       ],
-      "url": "http://arxiv.org/abs/2612.02281v1",
+      "url": "http://arxiv.org/abs/2612.02281v2",
       "doi": "",
       "code": "",
       "featured": false,
@@ -1196,9 +1196,9 @@
     }
   ],
   "daily_digest": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "ids": [
-      "crossref-35ab10384d05c3"
+      "arxiv-1b7035002ec2d1"
     ],
     "target": "每天优选3–5篇；不足则不凑数",
     "mode": "算法初筛，未完成全文人工核验"
