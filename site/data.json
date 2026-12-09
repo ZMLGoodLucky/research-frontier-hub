@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T11:24:43+00:00",
-  "last_checked_at": "2026-12-08T11:24:43+00:00",
+  "generated_at": "2026-12-09T12:05:56+00:00",
+  "last_checked_at": "2026-12-09T12:05:56+00:00",
   "timezone": "Asia/Shanghai",
   "sources_note": "自动发现未进行同行评审；期刊与会议分区须人工核实。",
   "fetch_status": [
@@ -1196,10 +1196,8 @@
     }
   ],
   "daily_digest": {
-    "date": "2026-12-08",
-    "ids": [
-      "arxiv-1b7035002ec2d1"
-    ],
+    "date": "2026-12-09",
+    "ids": [],
     "target": "每天优选3–5篇；不足则不凑数",
     "mode": "算法初筛，未完成全文人工核验"
   },
