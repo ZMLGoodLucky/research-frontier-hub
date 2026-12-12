@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-05T18:07:29+08:00",
+  "checked_at": "2026-12-13T00:27:06+08:00",
   "timezone": "Asia/Shanghai",
   "lookback_days": 14,
-  "source_data_generated_at": "2026-12-05T08:34:02+00:00",
+  "source_data_generated_at": "2026-12-12T15:09:01+00:00",
   "review_method": "基于公开元数据标题/主题自动匹配，非论文全文核验",
   "status": "自动证据更新不修改核心科学问题及三个创新假设",
   "topics": {
@@ -18,21 +18,9 @@
       "summary": "新增匹配 0 篇；论文贡献及重叠性待全文核验"
     },
     "graph-credibility": {
-      "papers": [
-        {
-          "title": "TraffiCL: Regime-Aware Continual Learning for Traffic Forecasting",
-          "date": "2026-12-02",
-          "venue": "arXiv 预印本平台",
-          "url": "http://arxiv.org/abs/2612.03686v1",
-          "doi": "",
-          "discovered_via": [
-            "arXiv"
-          ],
-          "candidate_only": true
-        }
-      ],
-      "new_count": 1,
-      "summary": "新增匹配 1 篇；论文贡献及重叠性待全文核验"
+      "papers": [],
+      "new_count": 0,
+      "summary": "新增匹配 0 篇；论文贡献及重叠性待全文核验"
     }
   },
   "seen": {
