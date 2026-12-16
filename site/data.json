@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T19:53:28+00:00",
-  "last_checked_at": "2026-12-15T19:53:28+00:00",
+  "generated_at": "2026-12-16T11:57:49+00:00",
+  "last_checked_at": "2026-12-16T11:57:49+00:00",
   "timezone": "Asia/Shanghai",
   "sources_note": "自动发现未进行同行评审；期刊与会议分区须人工核实。",
   "fetch_status": [
@@ -12,8 +12,8 @@
     },
     {
       "source": "arXiv",
-      "ok": true,
-      "collected": 4
+      "ok": false,
+      "error": "The read operation timed out"
     },
     {
       "source": "Crossref",
@@ -1323,7 +1323,7 @@
     }
   ],
   "daily_digest": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "ids": [],
     "target": "每天优选3–5篇；不足则不凑数",
     "mode": "算法初筛，未完成全文人工核验"
