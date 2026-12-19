@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-13T00:27:06+08:00",
+  "checked_at": "2026-12-19T15:24:12+08:00",
   "timezone": "Asia/Shanghai",
   "lookback_days": 14,
-  "source_data_generated_at": "2026-12-12T15:09:01+00:00",
+  "source_data_generated_at": "2026-12-19T05:47:52+00:00",
   "review_method": "基于公开元数据标题/主题自动匹配，非论文全文核验",
   "status": "自动证据更新不修改核心科学问题及三个创新假设",
   "topics": {
@@ -18,9 +18,21 @@
       "summary": "新增匹配 0 篇；论文贡献及重叠性待全文核验"
     },
     "graph-credibility": {
-      "papers": [],
-      "new_count": 0,
-      "summary": "新增匹配 0 篇；论文贡献及重叠性待全文核验"
+      "papers": [
+        {
+          "title": "Spatial Operators Converge, Temporal Operators Diverge: A Factorial Study of Representational Identity in Traffic Forecasting",
+          "date": "2026-12-11",
+          "venue": "arXiv 预印本平台",
+          "url": "http://arxiv.org/abs/2612.18347v1",
+          "doi": "",
+          "discovered_via": [
+            "arXiv"
+          ],
+          "candidate_only": true
+        }
+      ],
+      "new_count": 1,
+      "summary": "新增匹配 1 篇；论文贡献及重叠性待全文核验"
     }
   },
   "seen": {
@@ -31,6 +43,7 @@
     "graph-credibility": [
       "http://arxiv.org/abs/2611.30148v1",
       "http://arxiv.org/abs/2612.03686v1",
+      "http://arxiv.org/abs/2612.18347v1",
       "https://doi.org/10.4271/2026-99-2415",
       "https://doi.org/10.5281/zenodo.24430422"
     ]
