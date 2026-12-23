@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T07:08:22+00:00",
-  "last_checked_at": "2026-12-22T07:08:22+00:00",
+  "generated_at": "2026-12-23T06:41:36+00:00",
+  "last_checked_at": "2026-12-23T06:41:36+00:00",
   "timezone": "Asia/Shanghai",
   "sources_note": "自动发现未进行同行评审；期刊与会议分区须人工核实。",
   "fetch_status": [
@@ -18,7 +18,7 @@
     {
       "source": "Crossref",
       "ok": true,
-      "collected": 0
+      "collected": 3
     },
     {
       "source": "Semantic Scholar",
@@ -62,6 +62,55 @@
     }
   ],
   "items": [
+    {
+      "id": "crossref-b5704337e7bcb3",
+      "type": "paper",
+      "publication_type": "journal",
+      "discovered_via": [
+        "Crossref"
+      ],
+      "category": "事件与异常扰动",
+      "topics": [
+        "交通预测",
+        "事件"
+      ],
+      "title": "Forensic, administrative, and legal foundations of using covert patrol vehicles in the system of automatic traffic violation detection: problems of digital evidence proving",
+      "title_zh": "",
+      "date": "2026-12-23",
+      "source": "Crossref",
+      "venue": "Visnik Nacional’nogo universitetu «Lvivska politehnika». Seria: Uridicni nauki",
+      "status": "DOI元数据 · 待人工核验",
+      "level": "等级尚未核验；不能依据元数据推定分区 / CCF 等级",
+      "verified": false,
+      "problem": "自动发现候选：尚未核对全文的研究问题与创新贡献，请点击原文阅读。",
+      "method": "原始英文摘要摘录（未经人工核验）：The article provides a comprehensive scientific, practical, and dogmatic analysis of the legal and forensic foundations for the functioning of special unmarked patrol vehicles (\"phantom cars\") as a tool for ensuring road safety and countering systematic speeding in Ukraine. The determinants of the growth in road traffic accidents are investigated, among which the decrease in the preventive impact of stationary photo and video recording devices and the effect of drivers' selective discipline only within the visibility zones of marked police transport are highlighted. The genesis of the use of \"phantom cars\" in Ukraine is analyzed, in particular the experience of 2022, the reasons for its forced suspension, and the prerequisites for the restoration of the practice in August 2026 in Kyiv and ",
+      "contribution": "自动采集不进行创新性、领先性或方法有效性的判断。",
+      "relevance": "待人工审核与多视角、自监督、动态图或事件引导交通预测研究的直接关联。",
+      "questions": [
+        "论文是否公开实验数据与源码？",
+        "是否使用与既有工作一致的评价协议？"
+      ],
+      "url": "https://doi.org/10.23939/law2026.52.591",
+      "doi": "10.23939/law2026.52.591",
+      "code": "",
+      "featured": false,
+      "editorial": false,
+      "venue_abbr": "待核验",
+      "venue_full": "Visnik Nacional’nogo universitetu «Lvivska politehnika». Seria: Uridicni nauki",
+      "ccf_grade": "待核验",
+      "ccf_listed": null,
+      "ccf_edition": "2026-03-31 第七版",
+      "ccf_source": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+      "cas_zone": "2025版待核验",
+      "cas_edition": "2025历史版",
+      "cas_source": "https://las.cas.cn/news/tzgg/202603/t20260327_8178738.html",
+      "cas_top": null,
+      "cas_verification": "",
+      "impact_factor": null,
+      "impact_factor_year": null,
+      "impact_factor_source": "",
+      "letpub_url": ""
+    },
     {
       "id": "arxiv-9a6544b1b9f5eb",
       "type": "paper",
@@ -1365,8 +1414,10 @@
     }
   ],
   "daily_digest": {
-    "date": "2026-12-22",
-    "ids": [],
+    "date": "2026-12-23",
+    "ids": [
+      "crossref-b5704337e7bcb3"
+    ],
     "target": "每天优选3–5篇；不足则不凑数",
     "mode": "算法初筛，未完成全文人工核验"
   },
