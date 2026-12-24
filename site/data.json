@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T06:41:36+00:00",
-  "last_checked_at": "2026-12-23T06:41:36+00:00",
+  "generated_at": "2026-12-24T06:52:00+00:00",
+  "last_checked_at": "2026-12-24T06:52:00+00:00",
   "timezone": "Asia/Shanghai",
   "sources_note": "自动发现未进行同行评审；期刊与会议分区须人工核实。",
   "fetch_status": [
@@ -18,7 +18,7 @@
     {
       "source": "Crossref",
       "ok": true,
-      "collected": 3
+      "collected": 0
     },
     {
       "source": "Semantic Scholar",
@@ -33,7 +33,7 @@
     {
       "source": "IEEE Spectrum",
       "ok": true,
-      "collected": 1
+      "collected": 0
     },
     {
       "source": "Communications of the ACM · News",
@@ -1414,10 +1414,8 @@
     }
   ],
   "daily_digest": {
-    "date": "2026-12-23",
-    "ids": [
-      "crossref-b5704337e7bcb3"
-    ],
+    "date": "2026-12-24",
+    "ids": [],
     "target": "每天优选3–5篇；不足则不凑数",
     "mode": "算法初筛，未完成全文人工核验"
   },
