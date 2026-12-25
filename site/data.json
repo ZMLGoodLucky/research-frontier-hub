@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T06:52:00+00:00",
-  "last_checked_at": "2026-12-24T06:52:00+00:00",
+  "generated_at": "2026-12-25T07:09:18+00:00",
+  "last_checked_at": "2026-12-25T07:09:18+00:00",
   "timezone": "Asia/Shanghai",
   "sources_note": "自动发现未进行同行评审；期刊与会议分区须人工核实。",
   "fetch_status": [
     {
       "source": "OpenAlex",
-      "ok": true,
-      "collected": 0
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "arXiv",
       "ok": true,
-      "collected": 3
+      "collected": 2
     },
     {
       "source": "Crossref",
@@ -33,7 +33,7 @@
     {
       "source": "IEEE Spectrum",
       "ok": true,
-      "collected": 0
+      "collected": 1
     },
     {
       "source": "Communications of the ACM · News",
@@ -62,6 +62,48 @@
     }
   ],
   "items": [
+    {
+      "id": "ieee-spectrum-3d47c2339fb414",
+      "type": "insight",
+      "publication_type": "news",
+      "discovered_via": [
+        "IEEE Spectrum"
+      ],
+      "category": "权威资讯",
+      "topics": [
+        "交通预测"
+      ],
+      "title": "Humanoid Robots Take a Step Back From Legs",
+      "title_zh": "",
+      "date": "2026-12-24",
+      "source": "IEEE Spectrum",
+      "venue": "IEEE Spectrum",
+      "status": "机构资讯 · 非论文",
+      "level": "等级尚未核验；不能依据元数据推定分区 / CCF 等级",
+      "verified": false,
+      "problem": "自动发现候选：尚未核对全文的研究问题与创新贡献，请点击原文阅读。",
+      "method": "原始英文摘要摘录（未经人工核验）：The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-scale commercial setting. Cost, complexity, and the fundamental risk of a robot that has to constantly balance itself are all factors working against legged humanoids . Anywhere a legged robot is working around humans, it presents a potential danger of falling on them, which has made prospective customers wary. Some robotics companies are therefore taking a different approach: robots with humanlike upper bodies but wheeled bases instead of legs and feet. Such designs aren’t ideal for deployment in",
+      "contribution": "自动采集不进行创新性、领先性或方法有效性的判断。",
+      "relevance": "待人工审核与多视角、自监督、动态图或事件引导交通预测研究的直接关联。",
+      "questions": [
+        "论文是否公开实验数据与源码？",
+        "是否使用与既有工作一致的评价协议？"
+      ],
+      "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "doi": "",
+      "code": "",
+      "featured": false,
+      "editorial": false,
+      "venue_abbr": "机构资讯",
+      "venue_full": "IEEE Spectrum",
+      "ccf_grade": "不适用",
+      "ccf_listed": null,
+      "ccf_edition": null,
+      "ccf_source": "",
+      "cas_zone": "不适用",
+      "cas_edition": null,
+      "cas_source": ""
+    },
     {
       "id": "crossref-b5704337e7bcb3",
       "type": "paper",
@@ -1414,7 +1456,7 @@
     }
   ],
   "daily_digest": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "ids": [],
     "target": "每天优选3–5篇；不足则不凑数",
     "mode": "算法初筛，未完成全文人工核验"
