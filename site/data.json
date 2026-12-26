@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T07:09:18+00:00",
-  "last_checked_at": "2026-12-25T07:09:18+00:00",
+  "generated_at": "2026-12-26T06:50:18+00:00",
+  "last_checked_at": "2026-12-26T06:50:18+00:00",
   "timezone": "Asia/Shanghai",
   "sources_note": "自动发现未进行同行评审；期刊与会议分区须人工核实。",
   "fetch_status": [
     {
       "source": "OpenAlex",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "collected": 0
     },
     {
       "source": "arXiv",
       "ok": true,
-      "collected": 2
+      "collected": 1
     },
     {
       "source": "Crossref",
@@ -42,8 +42,8 @@
     },
     {
       "source": "Springer Nature · Nature",
-      "ok": true,
-      "collected": 0
+      "ok": false,
+      "error": "HTTP Error 503: Backend is unhealthy"
     },
     {
       "source": "Elsevier · ESWA",
@@ -1456,7 +1456,7 @@
     }
   ],
   "daily_digest": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "ids": [],
     "target": "每天优选3–5篇；不足则不凑数",
     "mode": "算法初筛，未完成全文人工核验"
