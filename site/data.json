@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T07:47:01+00:00",
-  "last_checked_at": "2026-12-29T07:47:01+00:00",
+  "generated_at": "2026-12-30T07:26:04+00:00",
+  "last_checked_at": "2026-12-30T07:26:04+00:00",
   "timezone": "Asia/Shanghai",
   "sources_note": "自动发现未进行同行评审；期刊与会议分区须人工核实。",
   "fetch_status": [
     {
       "source": "OpenAlex",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "collected": 0
     },
     {
       "source": "arXiv",
-      "ok": true,
-      "collected": 1
+      "ok": false,
+      "error": "HTTP Error 429: Unknown Error"
     },
     {
       "source": "Crossref",
@@ -22,8 +22,8 @@
     },
     {
       "source": "Semantic Scholar",
-      "ok": true,
-      "collected": 0
+      "ok": false,
+      "error": "HTTP Error 429: "
     },
     {
       "source": "MIT News · AI",
@@ -33,7 +33,7 @@
     {
       "source": "IEEE Spectrum",
       "ok": true,
-      "collected": 2
+      "collected": 3
     },
     {
       "source": "Communications of the ACM · News",
@@ -42,8 +42,8 @@
     },
     {
       "source": "Springer Nature · Nature",
-      "ok": false,
-      "error": "HTTP Error 503: Backend is unhealthy"
+      "ok": true,
+      "collected": 0
     },
     {
       "source": "Elsevier · ESWA",
@@ -62,6 +62,48 @@
     }
   ],
   "items": [
+    {
+      "id": "ieee-spectrum-22d883547dd57e",
+      "type": "insight",
+      "publication_type": "news",
+      "discovered_via": [
+        "IEEE Spectrum"
+      ],
+      "category": "权威资讯",
+      "topics": [
+        "交通预测"
+      ],
+      "title": "Who Gets the Moon’s Radio Spectrum?",
+      "title_zh": "",
+      "date": "2026-12-29",
+      "source": "IEEE Spectrum",
+      "venue": "IEEE Spectrum",
+      "status": "机构资讯 · 非论文",
+      "level": "等级尚未核验；不能依据元数据推定分区 / CCF 等级",
+      "verified": false,
+      "problem": "自动发现候选：尚未核对全文的研究问题与创新贡献，请点击原文阅读。",
+      "method": "原始英文摘要摘录（未经人工核验）：In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications— on Earth , and now on the moon, too. They’ll gather at the International Telecommunication Union ’s World Radiocommunication Conference 2027 (WRC-27), the latest in a line of radio gatherings tracing back more than a century. These meetings have historically organized global radio rules, including the SOS distress call (1906) and protected bands for radio astronomy (1959, 1963, and 1971). The coming conference is expected to consider, for the first time , dedicated frequency bands for radio communication on and around the moon. NASA is slated to have an Artemis mission to the moon in 2027, with a crewed landing expected in 2",
+      "contribution": "自动采集不进行创新性、领先性或方法有效性的判断。",
+      "relevance": "待人工审核与多视角、自监督、动态图或事件引导交通预测研究的直接关联。",
+      "questions": [
+        "论文是否公开实验数据与源码？",
+        "是否使用与既有工作一致的评价协议？"
+      ],
+      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "doi": "",
+      "code": "",
+      "featured": false,
+      "editorial": false,
+      "venue_abbr": "机构资讯",
+      "venue_full": "IEEE Spectrum",
+      "ccf_grade": "不适用",
+      "ccf_listed": null,
+      "ccf_edition": null,
+      "ccf_source": "",
+      "cas_zone": "不适用",
+      "cas_edition": null,
+      "cas_source": ""
+    },
     {
       "id": "ieee-spectrum-618dd4f1eb2ff2",
       "type": "insight",
@@ -1499,7 +1541,7 @@
     }
   ],
   "daily_digest": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "ids": [],
     "target": "每天优选3–5篇；不足则不凑数",
     "mode": "算法初筛，未完成全文人工核验"
