@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2027-01-01T07:43:53+00:00",
-  "last_checked_at": "2027-01-01T07:43:53+00:00",
+  "generated_at": "2027-01-02T07:17:56+00:00",
+  "last_checked_at": "2027-01-02T07:17:56+00:00",
   "timezone": "Asia/Shanghai",
   "sources_note": "自动发现未进行同行评审；期刊与会议分区须人工核实。",
   "fetch_status": [
@@ -1632,10 +1632,8 @@
     }
   ],
   "daily_digest": {
-    "date": "2027-01-01",
-    "ids": [
-      "openalex-05904a9d81b54a"
-    ],
+    "date": "2027-01-02",
+    "ids": [],
     "target": "每天优选3–5篇；不足则不凑数",
     "mode": "算法初筛，未完成全文人工核验"
   },
